@@ -1,0 +1,40 @@
+{
+  "version": "0.1.0",
+  "build": 7,
+  "date": "2026-12-03",
+  "notes": [
+    "Desktop: calls, servers and trays match the web; first-run tour"
+  ],
+  "files": {
+    "linux-x64-deb": {
+      "name": "maecca-0.1.0-linux-x64.deb",
+      "sha256": "1835dd26d505a93001bf5c444f4bbaa7e7fa1987d48929bf1e2f550e39638773",
+      "size": 23493036,
+      "min_os": "Debian 12, Ubuntu 22.04, Mint 21 or newer"
+    },
+    "linux-x64-rpm": {
+      "name": "maecca-0.1.0-linux-x64.rpm",
+      "sha256": "9f0d72818e71cc5a0c2bfc3b21029401a8ae331eda1851e1a66952378bd0c6fa",
+      "size": 32979187,
+      "min_os": "Fedora 36, openSUSE Tumbleweed or newer"
+    },
+    "linux-x64-appimage": {
+      "name": "maecca-0.1.0-linux-x64.AppImage",
+      "sha256": "a759d9fc9213573651899d3480c7229dd7218288a796cd01fdbaa196d4ce4f53",
+      "size": 31971832,
+      "min_os": "glibc 2.35 or newer"
+    },
+    "linux-x64-tar": {
+      "name": "maecca-0.1.0-linux-x64.tar.gz",
+      "sha256": "f901d038b4d8ab1c379c34016b259cd97ef53a4be57145deb4dc2f65e2755c0d",
+      "size": 33154674,
+      "min_os": "glibc 2.35 or newer"
+    },
+    "linux-x64": {
+      "name": "maecca-0.1.0-linux-x64.tar.gz",
+      "sha256": "f901d038b4d8ab1c379c34016b259cd97ef53a4be57145deb4dc2f65e2755c0d",
+      "size": 33154674,
+      "min_os": "glibc 2.35 or newer"
+    }
+  }
+}
